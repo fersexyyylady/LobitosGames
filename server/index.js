@@ -31,7 +31,7 @@ if (isDev) {
   );
   app.use(morgan("combined", { stream: accessLogStream }));
 }
-app.use(morgan("dev")); // Esto se ve en la consola de Railway
+app.use(morgan("dev"));
 
 // ── Helmet ────────────────────────────────────────────────────────────────────
 app.use(
@@ -121,12 +121,10 @@ app.use((req, res) => {
 // ── Error handler ─────────────────────────────────────────────────────────────
 app.use((err, req, res, _next) => {
   console.error("[Server Error]", err.message);
-  res
-    .status(500)
-    .json({
-      error: "Error interno del servidor",
-      ...(isDev && { detail: err.message }),
-    });
+  res.status(500).json({
+    error: "Error interno del servidor",
+    ...(isDev && { detail: err.message }),
+  });
 });
 
 // ── Conexión ──────────────────────────────────────────────────────────────────

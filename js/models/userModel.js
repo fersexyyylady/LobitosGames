@@ -1,10 +1,6 @@
-// js/models/userModel.js
 const PLACEHOLDER_USER =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Crect width='100%25' height='100%25' fill='%231a0533'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='18' fill='%236809e5'%3EUser%3C/text%3E%3C/svg%3E";
 
-// ─────────────────────────────────────────────────────────────
-// CAMBIA ESTO A true PARA USAR EL BACKEND REAL
-// ─────────────────────────────────────────────────────────────
 const USE_BACKEND = true;
 const API_BASE =
   "https://lobitosgameshostbackend-production.up.railway.app/api";
