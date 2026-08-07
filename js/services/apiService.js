@@ -8,7 +8,7 @@ class APIService {
     this.rawgBaseURL = "https://api.rawg.io/api";
 
     // RAWG API Key - CONFIGURADA
-    this.rawgApiKey = "9127fc9008cb4f9898d42b7da484b496";
+    this.rawgApiKey = "";
 
     // Cache para reducir llamadas a las APIs
     this.cache = {
